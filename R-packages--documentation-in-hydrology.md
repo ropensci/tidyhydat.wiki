@@ -1,3 +1,4 @@
+This page is intended to be complimentary to the `tidyhydat` package by listing and cataloguing hydrology resources that can be used with tidyhydat. Ideally any resource here would have a corresponding function in `tidyhydat` that could convert data from the standard `tidyhydat` output to what the model/summary format required by the package is. 
 ## Packages
 
 ### CRAN
@@ -7,3 +8,4 @@
 ## Documentation
 ### USGS
  - [User Guide to Exploration and Graphics for RivEr Trends (EGRET) and dataRetrieval: R Packages for Hydrologic Data](https://pubs.er.usgs.gov/publication/tm4A10)
+ - [CRAN](https://CRAN.R-project.org/package=EGRET)
