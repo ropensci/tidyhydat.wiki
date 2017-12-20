@@ -8,5 +8,5 @@ This page is intended to be complimentary to the `tidyhydat` package by listing 
  - [GitHub](https://github.com/USGS-R/dataRetrieval)
 ## Documentation
  - [tidyhydat article](http://joss.theoj.org/papers/8fc1d00db51c3015ad49ab35b622423c)
-
+ - [tidyhydat vignette](https://cran.r-project.org/web/packages/tidyhydat/vignettes/tidyhydat_an_introduction.html)
 
