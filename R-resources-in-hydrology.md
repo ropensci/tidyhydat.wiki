@@ -1,1 +1,0 @@
-This page is intended to be complimentary to the `tidyhydat` package by listing and cataloguing hydrology resources that can be used with tidyhydat. Ideally any resource here would have a corresponding function in `tidyhydat` that could convert data from the standard `tidyhydat` output to what the model/summary format required by the package is. 
