@@ -6,11 +6,7 @@ This page is intended to be complimentary to the `tidyhydat` package by listing 
 ### dataRetrieval
  - [CRAN](https://cran.r-project.org/web/packages/dataRetrieval/index.html)
  - [GitHub](https://github.com/USGS-R/dataRetrieval)
-
-### CRAN
-
-### Github
-
 ## Documentation
-### USGS
+ - [tidyhydat article](http://joss.theoj.org/papers/8fc1d00db51c3015ad49ab35b622423c)
+
 
